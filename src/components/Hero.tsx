@@ -35,8 +35,9 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.7, ease: [0.23, 1, 0.32, 1] }}
           className="text-lg sm:text-xl text-[var(--text-secondary)] max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          I build multi-agent systems, RAG pipelines, and ship open-source tools
-          that make AI development faster. Currently at{" "}
+          I take LLM systems from prototype to production: forward deployed on
+          client projects, and building the agents, evaluation and cost
+          engineering behind them. Currently at{" "}
           <span className="text-[var(--text-primary)] font-medium">Quantiphi</span>.
         </motion.p>
 
@@ -52,6 +53,15 @@ export default function Hero() {
               hover:bg-[var(--accent-light)] transition-all duration-200 active:scale-[0.97]"
           >
             View Projects
+          </a>
+          <a
+            href="/Sai_Narayana_B_GenAI_Engineer_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-6 py-3 border border-[var(--accent)] text-[var(--accent-light)] rounded-lg font-medium text-sm
+              hover:bg-[var(--accent)] hover:text-white transition-all duration-200 active:scale-[0.97]"
+          >
+            Download Resume
           </a>
           <a
             href="#contact"

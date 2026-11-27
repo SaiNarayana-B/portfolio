@@ -16,9 +16,10 @@ export default function About() {
           <div>
             <p className="text-[var(--text-secondary)] leading-relaxed mb-4 text-base">
               I work at the intersection of large language models and production engineering.
-              At Quantiphi, I&apos;ve built spec-driven development harnesses that let a 6-person team
-              deliver a project scoped for 15, LLM usage analytics across our LLM gateway, multi-agent
-              systems that cut pipeline runtimes by 95%, and caching and routing that cut inference cost by 37%.
+              At Quantiphi, I work as a Forward Deployed Engineer on client projects: I took one
+              client&apos;s core AI module from 15% to over 90% accuracy in 10 days, and helped a 6-person
+              team deliver a project scoped for 15. I also build and run our Claude Code platform and
+              LLM gateway, where I fixed a caching bug leaking over $1,000 a week and cut inference cost by 37%.
             </p>
             <p className="text-[var(--text-secondary)] leading-relaxed mb-6 text-base">
               Outside work, I ship open source — my tool{" "}
@@ -52,8 +53,8 @@ export default function About() {
               <p className="text-xs text-[var(--text-muted)] mt-0.5">Runtime Reduction</p>
             </div>
             <div>
-              <p className="text-2xl font-bold text-[var(--accent-light)]">5</p>
-              <p className="text-xs text-[var(--text-muted)] mt-0.5">Certifications</p>
+              <p className="text-2xl font-bold text-[var(--accent-light)]">15% → 90%</p>
+              <p className="text-xs text-[var(--text-muted)] mt-0.5">Module Accuracy in 10 Days</p>
             </div>
           </div>
         </div>
