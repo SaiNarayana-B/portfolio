@@ -10,7 +10,7 @@ export const personalInfo = {
   linkedinHandle: "sai23",
   location: "Bengaluru, India",
   summary:
-    "Applied AI Engineer with close to 2 years at Quantiphi taking LLM systems from prototype to production. Works across the full loop: agents and tool integrations, the evaluation and usage analytics that show whether they work, and the cost and latency engineering that keeps them viable at scale. As a Forward Deployed Engineer, embedded with a client team and used self-built spec-driven development harnesses to deliver a project scoped for 15 people with 6, in 50 of 90 planned days.",
+    "Applied AI Engineer with close to 2 years at Quantiphi taking LLM systems from prototype to production. Works across the full loop: agents and tool integrations, the evaluation and usage analytics that show whether they work, and the cost and latency engineering that keeps them viable at scale. As a Forward Deployed Engineer, took a client's core AI module from 15% to over 90% accuracy in 10 days and helped deliver a project scoped for 15 people with 6, in 50 of 90 planned days. Also builds and runs the company's Claude Code platform, where I traced and fixed a caching bug leaking over $1,000 a week.",
 };
 
 export interface Experience {
@@ -28,14 +28,17 @@ export const experiences: Experience[] = [
     location: "Bengaluru, India",
     period: "Jul 2025 - Present",
     highlights: [
-      "Built spec-driven development (SDD) harnesses: agent workflows that take requirements to specs, code, tests, and deployment.",
-      "Embedded as one of two Forward Deployed Engineers with a global academic publisher's developers to build a research paper recommendation system using the harnesses. Delivered with 6 people against a planned 15-person team, in 50 days against a 90-day plan.",
-      "Built Cypher scripts that run on developers' machines to capture AI interaction logs from Copilot, Kiro, and Claude Code across 2,000+ employees, scoring prompt quality and effort saved.",
-      "Built a Cypher endpoint on the company's LLM gateway that analyses every request from the Codeaira web app and Claude Code, categorises and rates each interaction, and classifies work as SDD or non-SDD. Ran it on flex inference and used a shadow deployment to compare two models on live traffic.",
-      "Built TEX Agent, a multi-agent system on Google ADK that spawns parallel agents per role and returns ranked candidates, using RAG over 2,000+ documents in Vertex AI Vector Search. Cut runtime by 95% (45 min to 5 min).",
-      "Built a conversational NL2SQL agent used by 50+ PMs and business leads that turns plain-English questions into BigQuery SQL through an MCP server.",
+      "Embedded as one of two Forward Deployed Engineers with a global academic publisher's developers to build an AI copyediting system for manuscripts and books using self-built spec-driven development (SDD) harnesses. Delivered with 6 people against a planned 15-person team, in 50 days against a 90-day plan.",
+      "Learned the project in a day, then re-architected and tuned its core module, which applies copyediting rules to the right text and generates the suggested edits. Raised accuracy from 15% to above 90% in 10 days, keeping it on schedule.",
+      "Fixed two other modules and wrote the architecture and implementation plan for the fourth.",
+      "On a legal document AI project for a US client, extended the evaluation harness and built a rules correction engine that compares AI output with ground truth, finds the root cause of each miss, and fixes the gap in the rule cards.",
+      "Built v2 of the FDE Advisor skill, the single entry point to the SDD harness my team built for Quantiphi, used by all FDEs and engineers working spec-driven. It now plans and executes tasks.",
+      "Traced a cost leak of over $1,000 a week in the company-wide Claude Code endpoint to misplaced cache markers: every auto-mode safety-check call was writing a new 1-hour cache. Fixed it and several other endpoint bugs in production.",
+      "Shipped to production a skill install command, a Google Search tool, and flex inference for Gemini models.",
+      "Built Cypher, AI usage analytics across 2,000+ employees: scripts that capture Copilot, Kiro, and Claude Code logs, and a gateway endpoint that rates every request. Used shadow deployments to move it to a newer model with no increase in cost or latency.",
+      "Built a conversational NL2SQL agent used by 50+ PMs and business leads, and designed and presented the QAssure MCP server after analysing the team's BigQuery, Drive and GCS data.",
+      "Built TEX Agent, a multi-agent staffing system on Google ADK with RAG over 2,000+ documents. Cut runtime by 95% (45 min to 5 min).",
       "Cut daily inference cost from $4,000 to $2,500 (37%) with prompt caching and model routing across Gemini and Claude.",
-      "Benchmarked the internal coding assistant against 5 open-source agents, then rewrote its system prompts and added slash-command skills.",
     ],
   },
   {
@@ -61,13 +64,13 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    name: "Spec-Driven Development Harnesses",
+    name: "Forward Deployed Engineering: Spec-Driven Delivery",
     description:
-      "Agent workflows that take requirements to specs, code, tests, and deployment, with the spec as the source of truth. Used as a Forward Deployed Engineer embedded with a client's developers to build a research paper recommendation system.",
+      "Self-built spec-driven development harnesses that take requirements to specs, code, tests, and deployment, plus v2 of the FDE Advisor skill, the single entry point to the harness for all of Quantiphi's FDEs and spec-driven engineers, which plans and executes tasks. Embedded with a global academic publisher's developers on an AI copyediting system for manuscripts and books: re-architected the core module that applies copyediting rules and generates suggested edits, fixed two more modules, and designed the fourth.",
     tech: ["Claude Code", "Coding Agents", "Spec-Driven Development", "Python"],
     links: [],
     highlight:
-      "Delivered with 6 people against a planned 15-person team, in 50 days against a 90-day plan.",
+      "Module accuracy from 15% to over 90% in 10 days. Project delivered with 6 people against a planned 15, in 50 of 90 days.",
   },
   {
     name: "patchwork-conventions",
@@ -90,31 +93,31 @@ export const projects: Project[] = [
     highlight: "95% runtime reduction — 45 min down to 5 min via dynamic parallel orchestration.",
   },
   {
-    name: "NL2SQL Agent",
+    name: "QAssure: NL2SQL Agent & MCP Server",
     description:
-      "Conversational NL2SQL agent that lets PMs and business leads query project health data in plain English, converts it to BigQuery SQL via an MCP server, and returns summarized results.",
+      "Conversational NL2SQL agent that lets PMs and business leads query project health data in plain English, converts it to BigQuery SQL via an MCP server, and returns summarized results. Designed the QAssure MCP server after analysing the team's BigQuery tables, Drive and GCS data, then documented and presented it to the team.",
     tech: ["MCP", "BigQuery", "NL2SQL", "Python", "FastAPI"],
     links: [],
     highlight:
-      "Enables non-technical users to query complex datasets using plain English.",
+      "Used by 50+ PMs and business leads.",
   },
   {
     name: "Cypher",
     description:
-      "AI usage analytics in two parts: scripts on developers' machines that capture interaction logs from Copilot, Kiro, and Claude Code, and an LLM gateway endpoint that analyses every Codeaira web app and Claude Code request, rates it, and classifies work as SDD or non-SDD.",
+      "AI usage analytics in two parts: scripts on developers' machines that capture interaction logs from Copilot, Kiro, and Claude Code, and an LLM gateway endpoint that analyses every Codeaira web app and Claude Code request, rates it, and classifies work as SDD or non-SDD. Shadow deployments in production moved it off a deprecated model to the latest one.",
     tech: ["Python", "LLM Gateway", "Flex Inference", "Shadow Deployment"],
     links: [],
     highlight:
-      "Covers 2,000+ employees. Shadow deployment compared two models on live traffic before choosing one.",
+      "Covers 2,000+ employees. Model upgrade with no increase in cost or latency.",
   },
   {
-    name: "Codeaira — Internal AI Coding Assistant",
+    name: "Codeaira: Company Claude Code Platform",
     description:
-      "Audited and improved the internal AI coding assistant (CLI + VS Code extension) by benchmarking against open-source tools, rewriting system prompts, and adding slash-command based skill invocation.",
-    tech: ["TypeScript", "VS Code API", "LLM", "CLI", "Node.js"],
+      "The company's AI coding platform: Claude Code and a web app behind an internal LLM gateway. Traced a cost leak to misplaced cache markers on auto-mode safety-check calls and fixed it, and shipped a skill install command, a Google Search tool, and flex inference for Gemini models. Earlier benchmarked the assistant against 5 open-source agents and rewrote its system prompts.",
+    tech: ["Claude Code", "LLM Gateway", "Flex Inference", "TypeScript", "CLI"],
     links: [],
     highlight:
-      "Internal developer tool used across engineering teams at Quantiphi.",
+      "Caching fix stopped a cost leak of over $1,000 a week. All changes live in production.",
   },
   {
     name: "LLM Caching & Cost Optimization",
